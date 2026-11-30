@@ -67,6 +67,32 @@ export const journey: JourneyEntry[] = [
   },
   {
     type: 'work',
+    cv: 'brief', // one line on the CV, so the Aetherpontis role stays the first full role
+    start: [2026, 10],
+    end: 'present',
+    title: { en: 'IT Support (Alumni Internship)', id: 'IT Support (Magang Alumni)' },
+    org: 'Faculty of Cultural Sciences and Communication, Universitas Muhammadiyah Purwokerto',
+    text: {
+      en: 'IT support, accreditation preparation for English Literature, social media, and sastrainggris.ump.ac.id.',
+      id: 'Dukungan IT, persiapan akreditasi Sastra Inggris, media sosial, dan sastrainggris.ump.ac.id.',
+    },
+    points: [
+      {
+        en: 'Solve software and hardware problems and other day-to-day IT needs across the faculty',
+        id: 'Membantu menyelesaikan masalah software dan hardware serta kebutuhan IT sehari-hari di fakultas',
+      },
+      {
+        en: 'Help the English Literature study programme prepare for accreditation',
+        id: 'Membantu Program Studi Sastra Inggris dalam persiapan akreditasi',
+      },
+      {
+        en: 'Manage social media and the English Literature programme’s website (sastrainggris.ump.ac.id)',
+        id: 'Mengelola media sosial serta website Program Studi Sastra Inggris (sastrainggris.ump.ac.id)',
+      },
+    ],
+  },
+  {
+    type: 'work',
     start: [2026, 9],
     end: 'present',
     title: 'Remote Fullstack Developer',
@@ -437,7 +463,6 @@ export const journey: JourneyEntry[] = [
   },
   {
     type: 'organisation',
-    cv: false, // on the website, left off the CV to keep it at two pages
     start: [2023],
     end: [2024],
     title: { en: 'Human Resources Development Staff', id: 'Staf Pengembangan Sumber Daya Manusia' },

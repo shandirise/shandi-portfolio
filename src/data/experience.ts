@@ -31,6 +31,25 @@ export const roles: Role[] = [
     ],
   },
   {
+    date: { en: 'Oct 2026 – Present', id: 'Okt 2026 – Sekarang' },
+    title: { en: 'IT Support (Alumni Internship)', id: 'IT Support (Magang Alumni)' },
+    org: 'Faculty of Cultural Sciences and Communication, Universitas Muhammadiyah Purwokerto',
+    bullets: [
+      {
+        en: 'Solve software and hardware problems and other day-to-day IT needs across the faculty.',
+        id: 'Membantu menyelesaikan masalah software dan hardware serta kebutuhan IT sehari-hari lainnya di fakultas.',
+      },
+      {
+        en: 'Help the English Literature study programme prepare for accreditation.',
+        id: 'Membantu Program Studi Sastra Inggris dalam persiapan akreditasi.',
+      },
+      {
+        en: 'Manage social media and the English Literature programme’s website, sastrainggris.ump.ac.id.',
+        id: 'Mengelola media sosial serta website Program Studi Sastra Inggris, sastrainggris.ump.ac.id.',
+      },
+    ],
+  },
+  {
     date: { en: 'Oct 2025 – Oct 2026', id: 'Okt 2025 – Okt 2026' },
     title: 'Fullstack Developer',
     org: {

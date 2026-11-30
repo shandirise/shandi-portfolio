@@ -51,7 +51,7 @@ const W = PAGE.width - M.left - M.right;
 const C = { text: '#111111', muted: '#4d4d4d', rule: '#8c8c8c' };
 const F = { reg: 'Helvetica', bold: 'Helvetica-Bold', italic: 'Helvetica-Oblique' };
 const S = { body: 9.3, small: 8.8, title: 10.3, heading: 10.3 };
-const GAP = 1.1;
+const GAP = 0.9;
 
 export function buildCv(lang: Lang, siteUrl = ''): Promise<Buffer> {
   const t = (v: Text | undefined) => safe(pick(v, lang));
@@ -133,7 +133,7 @@ export function buildCv(lang: Lang, siteUrl = ''): Promise<Buffer> {
     row(title, right, { link });
     if (sub) meta(sub);
     points.forEach(bullet);
-    doc.y += 4.5;
+    doc.y += 3.5;
   };
 
   const brief = (left: string, right: string) => {
