@@ -118,6 +118,27 @@ export const journey: JourneyEntry[] = [
     },
   },
   {
+    type: 'work',
+    start: [2026, 8],
+    end: [2026, 9],
+    title: 'QA Tester',
+    org: 'Prometheus Academy',
+    text: {
+      en: 'Black-box and endpoint testing of the academy website, verifying fixes in every test cycle.',
+      id: 'Pengujian black box dan endpoint pada website akademi, memverifikasi revisi di setiap siklus pengujian.',
+    },
+    points: [
+      {
+        en: 'Tested the Prometheus Academy website: black-box testing against the specification, plus vulnerability checks such as endpoint testing',
+        id: 'Menguji website Prometheus Academy: pengujian black box sesuai spesifikasi, serta pemeriksaan kerentanan seperti pengecekan endpoint',
+      },
+      {
+        en: 'Verified fixes in every test cycle; checked business processes, workflows, user permissions and data validation against the requirements',
+        id: 'Memverifikasi revisi di setiap siklus pengujian; memastikan proses bisnis, alur kerja, hak akses pengguna, dan validasi data sesuai ketentuan',
+      },
+    ],
+  },
+  {
     type: 'project',
     start: [2026],
     title: 'Smart IAO',
@@ -167,25 +188,23 @@ export const journey: JourneyEntry[] = [
   {
     type: 'work',
     start: [2025, 10],
-    end: [2026, 9],
-    title: { en: 'IT Support Intern', id: 'Magang IT Support' },
-    org: {
-      en: 'Bureau of Cooperation & International Affairs, UMP',
-      id: 'Biro Kerja Sama & Urusan Internasional, UMP',
-    },
-    place: 'Banyumas',
+    end: [2026, 10],
+    title: 'Fullstack Developer',
+    org: 'Universitas Muhammadiyah Purwokerto',
+    place: { en: 'Banyumas, Central Java', id: 'Kab. Banyumas, Jawa Tengah' },
     text: {
-      en: 'Built Smart IAO on request and supported the office team day to day.',
-      id: 'Membangun Smart IAO atas permintaan dan mendukung tim kantor sehari-hari.',
+      en: 'Built Smart IAO for the international affairs bureau; testing and IT–user liaison on campus apps.',
+      id: 'Membangun Smart IAO untuk biro urusan internasional; pengujian dan penghubung tim IT–pengguna pada aplikasi kampus.',
     },
     points: [
       {
-        en: 'Supported the office’s IT needs and helped build applications that make daily work easier',
-        id: 'Membantu kebutuhan IT kantor serta mendukung pembuatan aplikasi untuk mempermudah pekerjaan',
+        en: 'Designed and built Smart IAO, the operations app of the Bureau of Cooperation & International Affairs, to reduce administrative work: inventory management, and travel-permit requests for international students',
+        id: 'Merancang dan mengembangkan Smart IAO, aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta izin perjalanan mahasiswa internasional',
       },
-      { en: 'Helped troubleshoot technology issues', id: 'Membantu troubleshooting masalah teknologi' },
-      { en: 'Social media editor', id: 'Editor media sosial' },
-      { en: 'Served as a buddy for international students', id: 'Membantu menjadi buddy bagi mahasiswa internasional' },
+      {
+        en: 'Contributed to campus applications built by the Bureau of Information Systems through system testing and as the liaison between the IT team and users',
+        id: 'Berkontribusi pada aplikasi kampus Biro Sistem Informasi melalui pengujian sistem dan peran sebagai penghubung antara tim IT dan pengguna',
+      },
     ],
   },
   {
@@ -220,6 +239,7 @@ export const journey: JourneyEntry[] = [
   },
   {
     type: 'work',
+    cv: 'brief', // one line on the CV, to keep it at two pages
     start: [2025, 2],
     end: [2025, 6],
     title: { en: 'IT Support Intern', id: 'Magang IT Support' },
@@ -402,6 +422,7 @@ export const journey: JourneyEntry[] = [
   },
   {
     type: 'organisation',
+    cv: false, // on the website, left off the CV to keep it at two pages
     start: [2023],
     end: [2024],
     title: { en: 'Human Resources Development Staff', id: 'Staf Pengembangan Sumber Daya Manusia' },

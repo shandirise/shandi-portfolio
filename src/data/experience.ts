@@ -31,20 +31,35 @@ export const roles: Role[] = [
     ],
   },
   {
-    date: { en: 'Oct 2025 – Sep 2026', id: 'Okt 2025 – Sep 2026' },
-    title: { en: 'IT Support Intern', id: 'Magang IT Support' },
+    date: { en: 'Oct 2025 – Oct 2026', id: 'Okt 2025 – Okt 2026' },
+    title: 'Fullstack Developer',
     org: {
-      en: 'Bureau of Cooperation & International Affairs, Universitas Muhammadiyah Purwokerto',
-      id: 'Biro Kerja Sama & Urusan Internasional, Universitas Muhammadiyah Purwokerto',
+      en: 'Universitas Muhammadiyah Purwokerto · Banyumas, Central Java',
+      id: 'Universitas Muhammadiyah Purwokerto · Kab. Banyumas, Jawa Tengah',
     },
     bullets: [
       {
-        en: 'Built Smart IAO, the office’s leave-permit and operations system, on request; the system was later evaluated in a peer-reviewed journal article.',
-        id: 'Membangun Smart IAO, sistem izin cuti dan operasional kantor, atas permintaan; sistem ini kemudian dievaluasi dalam artikel jurnal peer-reviewed.',
+        en: 'Designed and built Smart IAO, the operations app of the Bureau of Cooperation & International Affairs, to cut administrative work: inventory management, and travel-permit requests for international students. The system was later evaluated in a peer-reviewed journal article.',
+        id: 'Merancang dan mengembangkan Smart IAO, aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta pengajuan dan pengelolaan izin perjalanan mahasiswa internasional. Sistem ini kemudian dievaluasi dalam artikel jurnal peer-reviewed.',
       },
       {
-        en: 'Provided day-to-day IT support for the office team.',
-        id: 'Memberikan dukungan IT harian untuk tim kantor.',
+        en: 'Contributed to campus applications built by the Bureau of Information Systems through system testing and as the liaison between the IT team and users, so the apps fit day-to-day operations.',
+        id: 'Berkontribusi pada proyek aplikasi kampus yang dikembangkan Biro Sistem Informasi melalui pengujian sistem dan peran sebagai penghubung antara tim IT dan pengguna, guna memastikan aplikasi sesuai dengan kebutuhan operasional.',
+      },
+    ],
+  },
+  {
+    date: { en: 'Aug – Sep 2026', id: 'Agu – Sep 2026' },
+    title: 'QA Tester',
+    org: 'Prometheus Academy',
+    bullets: [
+      {
+        en: 'Tested the Prometheus Academy website: black-box testing to confirm every feature works to specification, plus vulnerability checks such as endpoint testing.',
+        id: 'Melakukan pengujian website Prometheus Academy, meliputi pengujian black box untuk memastikan fungsi sistem berjalan sesuai spesifikasi, serta pemeriksaan kerentanan website seperti pengecekan endpoint.',
+      },
+      {
+        en: 'Tracked and verified fixes in every test cycle, and checked that business processes, workflows, user permissions and data validation followed the requirements.',
+        id: 'Memantau dan memverifikasi tindak lanjut revisi pada setiap siklus pengujian, serta memastikan proses bisnis, alur kerja, hak akses pengguna, dan validasi data berjalan sesuai ketentuan yang berlaku.',
       },
     ],
   },

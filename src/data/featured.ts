@@ -57,16 +57,16 @@ export const featured: CaseStudy[] = [
   },
   {
     id: 'smart-iao',
-    kicker: { en: 'Internship · Research-backed', id: 'Magang · Didukung riset' },
+    kicker: { en: 'University app · Research-backed', id: 'Aplikasi kampus · Didukung riset' },
     title: 'Smart IAO',
     oneLiner: {
-      en: 'Leave-permit and operations system for the university’s international office.',
-      id: 'Sistem izin cuti dan operasional untuk kantor urusan internasional kampus.',
+      en: 'Operations system for the university’s international office: inventory, and permit requests for international students.',
+      id: 'Sistem operasional untuk kantor urusan internasional kampus: inventaris dan pengajuan izin mahasiswa internasional.',
     },
     facts: [
       {
         key: { en: 'Context', id: 'Konteks' },
-        value: { en: 'Built on request during an internship', id: 'Dibuat atas permintaan saat magang' },
+        value: { en: 'Built as the bureau’s fullstack developer', id: 'Dibangun sebagai fullstack developer biro' },
       },
       {
         key: { en: 'Office', id: 'Kantor' },
@@ -94,10 +94,13 @@ export const featured: CaseStudy[] = [
     points: [
       { en: 'Built with native PHP', id: 'Dibangun dengan PHP' },
       {
-        en: 'Made on request during my internship at the Bureau of Cooperation & International Affairs',
-        id: 'Dibuat sesuai permintaan saat magang di Biro Kerjasama dan Urusan Internasional',
+        en: 'Made on request for the Bureau of Cooperation & International Affairs, UMP',
+        id: 'Dibuat sesuai permintaan Biro Kerja Sama dan Urusan Internasional UMP',
       },
-      { en: 'An operational system that supports day-to-day office work', id: 'Sistem operasional penunjang kerja kantor' },
+      {
+        en: 'Operations system for day-to-day office work: inventory management and permit requests for international students',
+        id: 'Sistem operasional penunjang kerja kantor: manajemen inventaris dan pengajuan izin mahasiswa internasional',
+      },
     ],
     cover: {
       tone: 'surface',
