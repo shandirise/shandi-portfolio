@@ -71,7 +71,7 @@ export const featured: CaseStudy[] = [
       {
         key: { en: 'Office', id: 'Kantor' },
         value: {
-          en: 'Bureau of Cooperation & International Affairs, UMP',
+          en: 'Bureau of Partnership & International Affairs, UMP',
           id: 'Biro Kerja Sama & Urusan Internasional, UMP',
         },
       },
@@ -91,10 +91,11 @@ export const featured: CaseStudy[] = [
     },
     note: { en: 'Internal system · no public link', id: 'Sistem internal · tanpa tautan publik' },
     year: 2026,
+    cv: 'brief', // one line under Projects; it is also in Experience and Publications on the CV
     points: [
       { en: 'Built with native PHP', id: 'Dibangun dengan PHP' },
       {
-        en: 'Made on request for the Bureau of Cooperation & International Affairs, UMP',
+        en: 'Made on request for the Bureau of Partnership & International Affairs, UMP',
         id: 'Dibuat sesuai permintaan Biro Kerja Sama dan Urusan Internasional UMP',
       },
       {

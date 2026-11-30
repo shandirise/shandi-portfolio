@@ -39,6 +39,7 @@ export const skillGroups: SkillGroup[] = [
       { name: 'GraphQL', icon: 'graphql' },
       { name: 'ASP.NET', icon: 'dotnet' },
       { name: 'Expo', icon: 'expo' },
+      { name: 'WordPress', icon: 'wordpress' },
       { name: 'Bootstrap', icon: 'bootstrap' },
     ],
   },

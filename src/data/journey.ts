@@ -143,7 +143,7 @@ export const journey: JourneyEntry[] = [
     start: [2026],
     title: 'Smart IAO',
     org: {
-      en: 'Bureau of Cooperation & International Affairs, UMP',
+      en: 'Bureau of Partnership & International Affairs, UMP',
       id: 'Biro Kerja Sama & Urusan Internasional, UMP',
     },
     text: {
@@ -193,19 +193,34 @@ export const journey: JourneyEntry[] = [
     org: 'Universitas Muhammadiyah Purwokerto',
     place: { en: 'Banyumas, Central Java', id: 'Kab. Banyumas, Jawa Tengah' },
     text: {
-      en: 'Built Smart IAO for the international affairs bureau; testing and IT–user liaison on campus apps.',
-      id: 'Membangun Smart IAO untuk biro urusan internasional; pengujian dan penghubung tim IT–pengguna pada aplikasi kampus.',
+      en: 'Built Smart IAO, managed international.ump.ac.id, and bridged bureau staff and IT on SIMPATI.',
+      id: 'Membangun Smart IAO, mengelola international.ump.ac.id, dan menjembatani staf biro dengan tim IT pada SIMPATI.',
     },
     points: [
       {
-        en: 'Designed and built Smart IAO, the operations app of the Bureau of Cooperation & International Affairs, to reduce administrative work: inventory management, and travel-permit requests for international students',
+        en: 'Designed and built Smart IAO, the operations app of the Bureau of Partnership & International Affairs, to reduce administrative work: inventory management, and travel-permit requests for international students',
         id: 'Merancang dan mengembangkan Smart IAO, aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta izin perjalanan mahasiswa internasional',
       },
       {
-        en: 'Contributed to campus applications built by the Bureau of Information Systems through system testing and as the liaison between the IT team and users',
-        id: 'Berkontribusi pada aplikasi kampus Biro Sistem Informasi melalui pengujian sistem dan peran sebagai penghubung antara tim IT dan pengguna',
+        en: 'Managed the bureau’s WordPress website (international.ump.ac.id), including custom HTML elements',
+        id: 'Mengelola website WordPress biro (international.ump.ac.id), termasuk elemen HTML kustom',
+      },
+      {
+        en: 'Bridged bureau staff and the Bureau of Information Systems’ IT team on SIMPATI (simpati.ump.ac.id) and other campus apps, translating needs both ways and testing the system',
+        id: 'Menjembatani staf biro dan tim IT Biro Sistem Informasi pada SIMPATI (simpati.ump.ac.id) dan aplikasi kampus lain, menerjemahkan kebutuhan kedua pihak dan menguji sistem',
       },
     ],
+  },
+  {
+    type: 'project',
+    start: [2025, 10],
+    end: [2026, 10],
+    title: { en: 'UMP International Office website', id: 'Website Kantor Internasional UMP' },
+    org: 'international.ump.ac.id',
+    text: {
+      en: 'Managed the bureau’s WordPress site, with custom HTML elements.',
+      id: 'Mengelola situs WordPress biro, dengan beberapa elemen HTML kustom.',
+    },
   },
   {
     type: 'work',

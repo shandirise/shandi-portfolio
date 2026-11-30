@@ -52,6 +52,18 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: { en: 'UMP International Office website', id: 'Website Kantor Internasional UMP' },
+    type: { en: 'Website · WordPress', id: 'Situs web · WordPress' },
+    description: {
+      en: 'Website of the Bureau of Partnership & International Affairs, Universitas Muhammadiyah Purwokerto. Managed on WordPress, with custom HTML elements.',
+      id: 'Website Biro Kerja Sama dan Urusan Internasional, Universitas Muhammadiyah Purwokerto. Dikelola dengan WordPress, dengan beberapa elemen HTML kustom.',
+    },
+    stack: ['WordPress', 'HTML', 'CSS'],
+    year: 2026,
+    links: { site: 'https://international.ump.ac.id/' },
+    cv: false, // already in Experience on the CV
+  },
+  {
     name: 'SI-UMKM',
     type: { en: 'Web app', id: 'Aplikasi web' },
     description: {

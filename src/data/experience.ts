@@ -39,12 +39,16 @@ export const roles: Role[] = [
     },
     bullets: [
       {
-        en: 'Designed and built Smart IAO, the operations app of the Bureau of Cooperation & International Affairs, to cut administrative work: inventory management, and travel-permit requests for international students. The system was later evaluated in a peer-reviewed journal article.',
+        en: 'Designed and built Smart IAO, the operations app of the Bureau of Partnership & International Affairs, to cut administrative work: inventory management, and travel-permit requests for international students. The system was later evaluated in a peer-reviewed journal article.',
         id: 'Merancang dan mengembangkan Smart IAO, aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta pengajuan dan pengelolaan izin perjalanan mahasiswa internasional. Sistem ini kemudian dievaluasi dalam artikel jurnal peer-reviewed.',
       },
       {
-        en: 'Contributed to campus applications built by the Bureau of Information Systems through system testing and as the liaison between the IT team and users, so the apps fit day-to-day operations.',
-        id: 'Berkontribusi pada proyek aplikasi kampus yang dikembangkan Biro Sistem Informasi melalui pengujian sistem dan peran sebagai penghubung antara tim IT dan pengguna, guna memastikan aplikasi sesuai dengan kebutuhan operasional.',
+        en: 'Managed the bureau’s WordPress website, international.ump.ac.id, including custom HTML elements.',
+        id: 'Mengelola website WordPress biro, international.ump.ac.id, termasuk beberapa elemen HTML kustom.',
+      },
+      {
+        en: 'Bridged the bureau’s staff and the IT team of the Bureau of Information Systems on SIMPATI (simpati.ump.ac.id) and other campus apps: as a programmer working inside the bureau, I translated needs both ways and tested the system, so the apps fit day-to-day operations.',
+        id: 'Menjadi penghubung antara staf biro dan tim IT Biro Sistem Informasi pada SIMPATI (simpati.ump.ac.id) dan aplikasi kampus lainnya: sebagai programmer yang bekerja di dalam biro, saya menjembatani kebutuhan kedua pihak dan melakukan pengujian sistem, guna memastikan aplikasi sesuai dengan kebutuhan operasional.',
       },
     ],
   },
