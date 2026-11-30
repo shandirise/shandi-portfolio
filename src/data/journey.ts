@@ -27,15 +27,54 @@ export const journey: JourneyEntry[] = [
     },
   },
   {
+    type: 'project',
+    start: [2026, 11],
+    title: { en: 'Fundor mobile app', id: 'Aplikasi mobile Fundor' },
+    org: {
+      en: 'React Native app for Android and iOS · in review',
+      id: 'Aplikasi React Native untuk Android dan iOS · sedang direview',
+    },
+    text: {
+      en: 'Expo app on the same API as the website: one database, one set of accounts, Hungarian and English.',
+      id: 'Aplikasi Expo di atas API yang sama dengan website: satu database, satu akun, bahasa Hongaria dan Inggris.',
+    },
+  },
+  {
+    type: 'project',
+    start: [2026, 11],
+    title: 'Studio OS',
+    org: {
+      en: 'Agency workspace from lead to paid invoice',
+      id: 'Workspace agensi dari prospek hingga invoice lunas',
+    },
+    text: {
+      en: '72 screens built from a Figma design with React, TypeScript and Tailwind CSS.',
+      id: '72 layar yang dibangun dari desain Figma dengan React, TypeScript, dan Tailwind CSS.',
+    },
+  },
+  {
+    type: 'project',
+    start: [2026, 11],
+    title: 'Jobs Seeker',
+    org: {
+      en: 'IT job aggregator for fresh graduates',
+      id: 'Agregator lowongan IT untuk fresh graduate',
+    },
+    text: {
+      en: 'Python scrapers and a one-page site that scores each vacancy on how easy it is to get.',
+      id: 'Scraper Python dan situs satu halaman yang memberi skor seberapa mudah tiap lowongan didapat.',
+    },
+  },
+  {
     type: 'work',
     start: [2026, 9],
-    end: [2026, 10],
+    end: [2026, 11],
     title: { en: 'Fullstack Developer (Pilot Project)', id: 'Fullstack Developer (Proyek Percontohan)' },
     org: 'Fundor.hu',
     place: { en: 'Remote · Hungary', id: 'Remote · Hongaria' },
     text: {
-      en: 'Docker deployment, sign-up flows, grant calculator, loans page and the v2.0 rebrand.',
-      id: 'Deployment Docker, alur pendaftaran, kalkulator hibah, halaman pinjaman, dan rebrand v2.0.',
+      en: 'Docker deployment, sign-up flows, grant calculator, loans page, the v2.0 rebrand and a React Native app.',
+      id: 'Deployment Docker, alur pendaftaran, kalkulator hibah, halaman pinjaman, rebrand v2.0, dan aplikasi React Native.',
     },
     points: [
       {
@@ -53,6 +92,10 @@ export const journey: JourneyEntry[] = [
       {
         en: 'Built product features: an interactive grant calculator, a loan information page, how-to-apply guides and a consultation box, plus mobile layout fixes and the v2.0 rebrand',
         id: 'Membangun fitur produk: kalkulator hibah interaktif, halaman informasi pinjaman, panduan cara mendaftar, dan kotak konsultasi, serta perbaikan tampilan mobile dan rebrand v2.0',
+      },
+      {
+        en: 'Built the Android and iOS app (React Native, Expo) on the same API as the website, sharing one database and one set of accounts, in Hungarian and English, with app-store requirements such as in-app account deletion',
+        id: 'Membangun aplikasi Android dan iOS (React Native, Expo) di atas API website: satu database, satu akun, dwibahasa Hongaria/Inggris, dan persyaratan store seperti hapus akun di aplikasi',
       },
     ],
   },
@@ -395,6 +438,7 @@ export const journey: JourneyEntry[] = [
   },
   {
     type: 'organisation',
+    cv: false, // on the website, left off the CV to keep it at two pages
     start: [2022],
     end: [2023],
     title: { en: 'Public Relations Staff', id: 'Staf Hubungan Masyarakat' },
@@ -408,6 +452,7 @@ export const journey: JourneyEntry[] = [
   },
   {
     type: 'organisation',
+    cv: false, // on the website, left off the CV to keep it at two pages
     start: [2022],
     end: [2023],
     title: { en: 'Member', id: 'Anggota' },

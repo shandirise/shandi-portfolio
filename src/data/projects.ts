@@ -10,6 +10,48 @@ import type { Project } from './types';
 
 export const projects: Project[] = [
   {
+    name: 'Studio OS',
+    type: { en: 'Web app · Figma to code', id: 'Aplikasi web · Figma ke kode' },
+    description: {
+      en: 'Agency workspace from lead to paid invoice: CRM, quotations, projects, invoicing and a client portal. 72 screens built from a Figma design.',
+      id: 'Workspace agensi dari prospek hingga invoice lunas: CRM, penawaran, proyek, penagihan, dan portal klien. 72 layar yang dibangun dari desain Figma.',
+    },
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+    year: 2026,
+    links: { code: 'https://github.com/shandirise/studio-os' },
+    points: [
+      {
+        en: 'Clickable frontend of an agency workspace (CRM, quotations, projects, invoicing, client portal), built from a 72-screen Figma design',
+        id: 'Frontend interaktif untuk workspace agensi (CRM, penawaran, proyek, penagihan, portal klien), dibangun dari desain Figma berisi 72 layar',
+      },
+      {
+        en: 'React 19, TypeScript, React Router 7 and Tailwind CSS v4: a design-system component library, lazy-loaded routes, mobile screens and linkable modals',
+        id: 'React 19, TypeScript, React Router 7, Tailwind CSS v4: komponen design system, route lazy-load, layar mobile',
+      },
+    ],
+  },
+  {
+    name: 'Jobs Seeker',
+    type: { en: 'Scraper + web tool', id: 'Scraper + alat web' },
+    description: {
+      en: 'IT job aggregator for fresh graduates that scores each vacancy on how easy it is to get.',
+      id: 'Agregator lowongan IT untuk fresh graduate yang memberi skor seberapa mudah tiap lowongan didapat.',
+    },
+    stack: ['Python', 'JavaScript'],
+    year: 2026,
+    links: { code: 'https://github.com/shandirise/jobs-seeker' },
+    points: [
+      {
+        en: 'Python scrapers collect IT vacancies from Indonesian job boards, company career sites, remote and freelance boards, and seasonal programs, with caching and a daily refresh',
+        id: 'Scraper Python mengumpulkan lowongan IT dari job board Indonesia, career site perusahaan, lowongan remote dan freelance, serta program musiman, dengan cache dan pembaruan harian',
+      },
+      {
+        en: 'Scores each vacancy 0–100 on how easy it is for a fresh graduate to get; one-file web page with filters, application tracking and deadline reminders',
+        id: 'Memberi skor 0–100 seberapa mudah tiap lowongan didapat fresh graduate; halaman web satu file dengan filter, pelacakan lamaran, dan pengingat deadline',
+      },
+    ],
+  },
+  {
     name: 'SI-UMKM',
     type: { en: 'Web app', id: 'Aplikasi web' },
     description: {
@@ -43,6 +85,7 @@ export const projects: Project[] = [
     },
     stack: ['Next.js', 'Express', 'JavaScript', 'SQL'],
     year: 2025,
+    cv: 'brief',
     links: { code: 'https://github.com/shandirise/todo-app' },
     points: [
       { en: 'Next.js frontend with Redux Toolkit for state management', id: 'Frontend Next.js dengan Redux Toolkit untuk manajemen state' },
@@ -61,6 +104,7 @@ export const projects: Project[] = [
     },
     stack: ['PHP'],
     year: 2025,
+    cv: 'brief',
     points: [
       { en: 'News management and a document archive', id: 'Berisi manajemen berita dan arsip dokumen' },
       { en: 'Shows real village data for transparency to residents', id: 'Menampilkan data real guna menjadi transparansi ke warga' },
@@ -72,6 +116,7 @@ export const projects: Project[] = [
     description: { en: 'Fitness app for mobile.', id: 'Aplikasi kebugaran untuk perangkat mobile.' },
     stack: ['React Native', 'TypeScript'],
     year: 2024,
+    cv: 'brief',
     links: { code: 'https://github.com/shandirise/fitzone' },
     points: [
       { en: 'Mobile workout app built with React Native and TypeScript', id: 'Aplikasi olahraga mobile yang dibangun dengan React Native dan TypeScript' },
@@ -90,7 +135,7 @@ export const projects: Project[] = [
     },
     stack: ['ASP.NET', 'C#', 'SQL'],
     year: 2023,
-    cv: 'brief',
+    cv: false, // on the website, left off the CV to keep it at two pages
   },
   {
     name: 'F1 Pedia',
@@ -102,6 +147,6 @@ export const projects: Project[] = [
     stack: ['HTML', 'CSS'],
     year: 2023,
     links: { site: 'https://shandirise.github.io/f1pedia/', code: 'https://github.com/shandirise/f1pedia' },
-    cv: 'brief',
+    cv: false, // on the website, left off the CV to keep it at two pages
   },
 ];

@@ -4,10 +4,14 @@ import type { OtherRole, Role, Text } from './types';
 
 export const roles: Role[] = [
   {
-    date: { en: 'Sep – Oct 2026', id: 'Sep – Okt 2026' },
+    date: 'Sep – Nov 2026',
     title: { en: 'Fullstack Developer (Pilot Project)', id: 'Fullstack Developer (Proyek Percontohan)' },
     org: { en: 'Fundor.hu · Remote, Hungary', id: 'Fundor.hu · Remote, Hongaria' },
     bullets: [
+      {
+        en: 'Built the Android and iOS app in React Native (Expo) on the same API as the website, with app-store requirements such as in-app account deletion; submitted for review in November 2026.',
+        id: 'Membangun aplikasi Android dan iOS dengan React Native (Expo) di atas API yang sama dengan website, lengkap dengan persyaratan store seperti penghapusan akun di dalam aplikasi; diajukan untuk direview pada November 2026.',
+      },
       {
         en: 'Containerised the Laravel and React application with Docker and set up the cloud deployment behind the live site.',
         id: 'Mengemas aplikasi Laravel dan React ke dalam container Docker dan menyiapkan deployment cloud di balik situs live.',

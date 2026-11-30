@@ -10,8 +10,8 @@ export const about = {
   },
 
   summary: {
-    en: 'I’m a fullstack developer from Purwokerto, Central Java, and a 2026 Informatics Engineering graduate of Universitas Muhammadiyah Purwokerto. I like owning a feature from the database to the deploy. Most recently that meant Fundor.hu, a live product for a Hungarian client, built remotely in a team of three. Outside code, I chaired a student organisation, coordinated a KKN village team and work comfortably in English.',
-    id: 'Saya fullstack developer dari Purwokerto, Jawa Tengah, dan lulusan Teknik Informatika Universitas Muhammadiyah Purwokerto tahun 2026. Saya suka memegang sebuah fitur dari database sampai deploy. Yang terbaru adalah Fundor.hu, produk live untuk klien di Hongaria yang dikerjakan remote dalam tim bertiga. Di luar kode, saya pernah memimpin organisasi mahasiswa, mengoordinasi tim KKN di desa, dan terbiasa bekerja dalam bahasa Inggris.',
+    en: 'I’m a fullstack developer from Purwokerto, Central Java, and a 2026 Informatics Engineering graduate of Universitas Muhammadiyah Purwokerto. I like owning a feature from the database to the deploy. Most recently that meant Fundor.hu, a live product for a Hungarian client built remotely in a team of three, and its React Native app for Android and iOS. Outside code, I chaired a student organisation, coordinated a KKN village team and work comfortably in English.',
+    id: 'Saya fullstack developer dari Purwokerto, Jawa Tengah, dan lulusan Teknik Informatika Universitas Muhammadiyah Purwokerto tahun 2026. Saya suka memegang sebuah fitur dari database sampai deploy. Yang terbaru adalah Fundor.hu, produk live untuk klien di Hongaria yang dikerjakan remote dalam tim bertiga, beserta aplikasi React Native-nya untuk Android dan iOS. Di luar kode, saya pernah memimpin organisasi mahasiswa, mengoordinasi tim KKN di desa, dan terbiasa bekerja dalam bahasa Inggris.',
   } as Text,
 
   /** Each fact can have several lines. */

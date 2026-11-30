@@ -24,6 +24,7 @@ export const skillGroups: SkillGroup[] = [
       { name: 'HTML', icon: 'html5' },
       { name: 'CSS', icon: 'css' },
       { name: 'C#', monogram: 'C#' },
+      { name: 'Python', icon: 'python' },
     ],
   },
   {
@@ -37,6 +38,7 @@ export const skillGroups: SkillGroup[] = [
       { name: 'Express', icon: 'express' },
       { name: 'GraphQL', icon: 'graphql' },
       { name: 'ASP.NET', icon: 'dotnet' },
+      { name: 'Expo', icon: 'expo' },
       { name: 'Bootstrap', icon: 'bootstrap' },
     ],
   },

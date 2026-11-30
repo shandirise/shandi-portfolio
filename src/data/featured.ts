@@ -23,6 +23,7 @@ export const featured: CaseStudy[] = [
       },
     ],
     myPart: [
+      { en: 'React Native app for Android and iOS', id: 'Aplikasi React Native untuk Android dan iOS' },
       { en: 'Docker build and cloud deployment', id: 'Build Docker dan deployment cloud' },
       { en: 'Email verification and password reset', id: 'Verifikasi email dan reset kata sandi' },
       { en: 'Grant calculator', id: 'Kalkulator hibah' },
@@ -30,13 +31,16 @@ export const featured: CaseStudy[] = [
       { en: 'Mobile fixes', id: 'Perbaikan tampilan mobile' },
       { en: 'v2.0 rebrand', id: 'Rebrand v2.0' },
     ],
-    stack: ['Laravel', 'PHP', 'React', 'TypeScript', 'Tailwind CSS', 'Docker'],
+    stack: ['Laravel', 'PHP', 'React', 'TypeScript', 'Tailwind CSS', 'Docker', 'React Native', 'Expo'],
     action: {
       label: { en: 'Visit fundor.hu', id: 'Kunjungi fundor.hu' },
       href: 'https://fundor.hu',
       style: 'primary',
     },
-    note: { en: 'Client code is proprietary', id: 'Kode milik klien (proprietary)' },
+    note: {
+      en: 'Client code is proprietary · mobile app in review',
+      id: 'Kode milik klien · aplikasi mobile sedang direview',
+    },
     cv: false, // already in Experience on the CV
     cover: {
       tone: 'accent',
@@ -46,7 +50,7 @@ export const featured: CaseStudy[] = [
       facts: [
         { key: { en: 'Team', id: 'Tim' }, value: { en: '3 people, remote', id: '3 orang, remote' } },
         { key: { en: 'Client', id: 'Klien' }, value: { en: 'Hungary · EU', id: 'Hongaria · UE' } },
-        { key: { en: 'Timeline', id: 'Periode' }, value: { en: 'Sep – Oct 2026', id: 'Sep – Okt 2026' } },
+        { key: { en: 'Timeline', id: 'Periode' }, value: 'Sep – Nov 2026' },
       ],
       image: '', // optional screenshot, e.g. '/images/fundor.jpg'
     },

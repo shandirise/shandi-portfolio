@@ -13,8 +13,8 @@ export const hero = {
     kicker: { en: 'Latest work · Live', id: 'Karya terbaru · Live' } as Text,
     title: 'Fundor.hu',
     text: {
-      en: 'Fintech product for a Hungarian client, built remotely in a team of three. Sep – Oct 2026.',
-      id: 'Produk fintech untuk klien di Hongaria, dikerjakan remote dalam tim bertiga. Sep – Okt 2026.',
+      en: 'Fintech product for a Hungarian client, built remotely in a team of three — now with a React Native app, in review.',
+      id: 'Produk fintech untuk klien di Hongaria, dikerjakan remote dalam tim bertiga — kini dengan aplikasi React Native, sedang direview.',
     } as Text,
     href: 'https://fundor.hu',
   },
