@@ -149,7 +149,8 @@ export interface JourneyEntry {
   place?: Text;
   /** Shown as "Sep – Oct 2026", "Oct 2025 – Sep 2026", "2022 – 2026"… automatically. */
   start: YearMonth;
-  end?: YearMonth;
+  /** Leave out for a single date; use 'present' for something still going on. */
+  end?: YearMonth | 'present';
   /** Which year group it sits in. Defaults to the start year. */
   year?: number;
   /** One line on the website. If left out, the first point is shown. */

@@ -14,7 +14,7 @@ export const featured: CaseStudy[] = [
     facts: [
       {
         key: { en: 'Context', id: 'Konteks' },
-        value: { en: 'Remote pilot project', id: 'Proyek percontohan, remote' },
+        value: { en: 'Pilot project via Aetherpontis', id: 'Proyek percontohan via Aetherpontis' },
       },
       { key: { en: 'Role', id: 'Peran' }, value: 'Fullstack Developer' },
       {

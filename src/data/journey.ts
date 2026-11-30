@@ -68,18 +68,18 @@ export const journey: JourneyEntry[] = [
   {
     type: 'work',
     start: [2026, 9],
-    end: [2026, 11],
-    title: { en: 'Fullstack Developer (Pilot Project)', id: 'Fullstack Developer (Proyek Percontohan)' },
-    org: 'Fundor.hu',
-    place: { en: 'Remote · Hungary', id: 'Remote · Hongaria' },
+    end: 'present',
+    title: 'Remote Fullstack Developer',
+    org: 'Aetherpontis Solutions OÜ',
+    place: 'Remote · Tallinn, Estonia',
     text: {
-      en: 'Docker deployment, sign-up flows, grant calculator, loans page, the v2.0 rebrand and a React Native app.',
-      id: 'Deployment Docker, alur pendaftaran, kalkulator hibah, halaman pinjaman, rebrand v2.0, dan aplikasi React Native.',
+      en: 'Custom software for European clients: Fundor.hu and its React Native app, plus a second project that is not public yet.',
+      id: 'Software kustom untuk klien Eropa: Fundor.hu beserta aplikasi React Native-nya, dan satu proyek lain yang belum bisa dipublikasikan.',
     },
     points: [
       {
-        en: 'One of three developers building Fundor.hu, a grant-matching platform that helps Hungarian SMEs find EU and national funding (Laravel, React, TypeScript)',
-        id: 'Salah satu dari tiga developer yang membangun Fundor.hu, platform pencocokan hibah yang membantu UKM di Hongaria menemukan pendanaan Uni Eropa dan nasional (Laravel, React, TypeScript)',
+        en: 'Fundor.hu (pilot project for a Hungarian client): one of three developers building a grant-matching platform that helps Hungarian SMEs find EU and national funding (Laravel, React, TypeScript)',
+        id: 'Fundor.hu (proyek percontohan untuk klien di Hongaria): salah satu dari tiga developer yang membangun platform pencocokan hibah bagi UKM Hongaria untuk menemukan pendanaan Uni Eropa dan nasional (Laravel, React, TypeScript)',
       },
       {
         en: 'Containerised the app with a multi-stage Docker build and deployed it to the cloud, including TLS and CSRF handling behind a reverse proxy',
@@ -96,6 +96,10 @@ export const journey: JourneyEntry[] = [
       {
         en: 'Built the Android and iOS app (React Native, Expo) on the same API as the website, sharing one database and one set of accounts, in Hungarian and English, with app-store requirements such as in-app account deletion',
         id: 'Membangun aplikasi Android dan iOS (React Native, Expo) di atas API website: satu database, satu akun, dwibahasa Hongaria/Inggris, dan persyaratan store seperti hapus akun di aplikasi',
+      },
+      {
+        en: 'A second client project, ongoing, that cannot be published yet under the client’s terms',
+        id: 'Proyek klien kedua yang sedang berjalan dan belum bisa dipublikasikan sesuai ketentuan klien',
       },
     ],
   },

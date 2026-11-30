@@ -43,7 +43,7 @@ export const projects: Project[] = [
     points: [
       {
         en: 'Python scrapers collect IT vacancies from Indonesian job boards, company career sites, remote and freelance boards, and seasonal programs, with caching and a daily refresh',
-        id: 'Scraper Python mengumpulkan lowongan IT dari job board Indonesia, career site perusahaan, lowongan remote dan freelance, serta program musiman, dengan cache dan pembaruan harian',
+        id: 'Scraper Python untuk job board Indonesia, career site, lowongan remote/freelance, dan program musiman',
       },
       {
         en: 'Scores each vacancy 0–100 on how easy it is for a fresh graduate to get; one-file web page with filters, application tracking and deadline reminders',

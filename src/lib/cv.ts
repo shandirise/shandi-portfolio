@@ -18,7 +18,7 @@ import { projects } from '../data/projects';
 import { research } from '../data/research';
 import { alsoComfortableWith, skillGroups, softSkills } from '../data/skills';
 import type { CvMode, JourneyEntry, Lang, Text, YearMonth } from '../data/types';
-import { formatRange, newestFirst } from './dates';
+import { formatRange, newestFirst, type EndDate } from './dates';
 import { t as pick } from './i18n';
 
 // Helvetica is a built-in PDF font and only covers the WinAnsi character set; map anything else.
@@ -56,7 +56,7 @@ const GAP = 1.1;
 export function buildCv(lang: Lang, siteUrl = ''): Promise<Buffer> {
   const t = (v: Text | undefined) => safe(pick(v, lang));
   const tl = (list: Text[] | undefined) => (list ?? []).map(t);
-  const range = (start: YearMonth, end?: YearMonth) => safe(formatRange(start, end, lang));
+  const range = (start: YearMonth, end?: EndDate) => safe(formatRange(start, end, lang));
   const h = cv.headings;
 
   const doc = new PDFDocument({

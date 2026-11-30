@@ -4,25 +4,29 @@ import type { OtherRole, Role, Text } from './types';
 
 export const roles: Role[] = [
   {
-    date: 'Sep – Nov 2026',
-    title: { en: 'Fullstack Developer (Pilot Project)', id: 'Fullstack Developer (Proyek Percontohan)' },
-    org: { en: 'Fundor.hu · Remote, Hungary', id: 'Fundor.hu · Remote, Hongaria' },
+    date: { en: 'Sep 2026 – Present', id: 'Sep 2026 – Sekarang' },
+    title: 'Remote Fullstack Developer',
+    org: 'Aetherpontis Solutions OÜ · Remote, Tallinn (Estonia)',
     bullets: [
       {
-        en: 'Built the Android and iOS app in React Native (Expo) on the same API as the website, with app-store requirements such as in-app account deletion; submitted for review in November 2026.',
-        id: 'Membangun aplikasi Android dan iOS dengan React Native (Expo) di atas API yang sama dengan website, lengkap dengan persyaratan store seperti penghapusan akun di dalam aplikasi; diajukan untuk direview pada November 2026.',
+        en: 'Build custom software for the European clients of Aetherpontis, an Estonian software development and technical talent company.',
+        id: 'Membangun software kustom untuk klien Eropa Aetherpontis, perusahaan pengembangan software dan talenta teknologi asal Estonia.',
       },
       {
-        en: 'Containerised the Laravel and React application with Docker and set up the cloud deployment behind the live site.',
-        id: 'Mengemas aplikasi Laravel dan React ke dalam container Docker dan menyiapkan deployment cloud di balik situs live.',
+        en: 'Fundor.hu, a grant-matching platform for a Hungarian client: containerised the Laravel and React app with Docker and set up the cloud deployment behind the live site.',
+        id: 'Fundor.hu, platform pencocokan hibah untuk klien di Hongaria: mengemas aplikasi Laravel dan React ke dalam container Docker dan menyiapkan deployment cloud di balik situs live.',
       },
       {
-        en: 'Built email verification and password reset, the grant calculator and the loans page, and fixed layout issues on mobile.',
-        id: 'Membangun verifikasi email dan reset kata sandi, kalkulator hibah, dan halaman pinjaman, serta memperbaiki masalah tata letak di mobile.',
+        en: 'Built email verification and password reset, the grant calculator and the loans page, fixed layout issues on mobile and delivered the v2.0 rebrand in a remote team of three.',
+        id: 'Membangun verifikasi email dan reset kata sandi, kalkulator hibah, dan halaman pinjaman, memperbaiki tata letak di mobile, serta menyelesaikan rebrand v2.0 dalam tim remote bertiga.',
       },
       {
-        en: 'Delivered the v2.0 rebrand in a remote team of three, working directly with the client in Hungary.',
-        id: 'Menyelesaikan rebrand v2.0 dalam tim remote bertiga, bekerja langsung dengan klien di Hongaria.',
+        en: 'Built the Fundor Android and iOS app in React Native (Expo) on the same API as the website, with app-store requirements such as in-app account deletion; submitted for review in November 2026.',
+        id: 'Membangun aplikasi Android dan iOS Fundor dengan React Native (Expo) di atas API yang sama dengan website, lengkap dengan persyaratan store seperti penghapusan akun di dalam aplikasi; diajukan untuk direview pada November 2026.',
+      },
+      {
+        en: 'Working on a second client project that cannot be published yet under the client’s terms.',
+        id: 'Sedang mengerjakan proyek klien kedua yang belum bisa dipublikasikan sesuai ketentuan klien.',
       },
     ],
   },
