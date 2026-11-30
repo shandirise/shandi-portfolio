@@ -71,7 +71,10 @@ export const journey: JourneyEntry[] = [
     start: [2026, 10],
     end: 'present',
     title: { en: 'IT Support (Alumni Internship)', id: 'IT Support (Magang Alumni)' },
-    org: 'Faculty of Cultural Sciences and Communication, Universitas Muhammadiyah Purwokerto',
+    org: {
+      en: 'Faculty of Cultural Sciences and Communication, Universitas Muhammadiyah Purwokerto',
+      id: 'Fakultas Ilmu Budaya dan Komunikasi, Universitas Muhammadiyah Purwokerto',
+    },
     text: {
       en: 'IT support, accreditation preparation for English Literature, social media, and sastrainggris.ump.ac.id.',
       id: 'Dukungan IT, persiapan akreditasi Sastra Inggris, media sosial, dan sastrainggris.ump.ac.id.',

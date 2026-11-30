@@ -33,7 +33,10 @@ export const roles: Role[] = [
   {
     date: { en: 'Oct 2026 – Present', id: 'Okt 2026 – Sekarang' },
     title: { en: 'IT Support (Alumni Internship)', id: 'IT Support (Magang Alumni)' },
-    org: 'Faculty of Cultural Sciences and Communication, Universitas Muhammadiyah Purwokerto',
+    org: {
+      en: 'Faculty of Cultural Sciences and Communication, Universitas Muhammadiyah Purwokerto',
+      id: 'Fakultas Ilmu Budaya dan Komunikasi, Universitas Muhammadiyah Purwokerto',
+    },
     bullets: [
       {
         en: 'Solve software and hardware problems and other day-to-day IT needs across the faculty.',
