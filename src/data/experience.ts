@@ -61,8 +61,8 @@ export const roles: Role[] = [
     },
     bullets: [
       {
-        en: 'Designed and built Smart IAO, the operations app of the Bureau of Partnership & International Affairs, to cut administrative work: inventory management, and travel-permit requests for international students. The system was later evaluated in a peer-reviewed journal article.',
-        id: 'Merancang dan mengembangkan Smart IAO, aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta pengajuan dan pengelolaan izin perjalanan mahasiswa internasional. Sistem ini kemudian dievaluasi dalam artikel jurnal peer-reviewed.',
+        en: 'Designed and built Smart IAO (smart-iao.ump.ac.id), the operations app of the Bureau of Partnership & International Affairs, to cut administrative work: inventory management, and travel-permit requests for international students. The system was later evaluated in a peer-reviewed journal article.',
+        id: 'Merancang dan mengembangkan Smart IAO (smart-iao.ump.ac.id), aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta pengajuan dan pengelolaan izin perjalanan mahasiswa internasional. Sistem ini kemudian dievaluasi dalam artikel jurnal peer-reviewed.',
       },
       {
         en: 'Managed the bureau’s WordPress website, international.ump.ac.id, including custom HTML elements.',

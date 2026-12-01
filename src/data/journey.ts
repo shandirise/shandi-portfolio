@@ -176,8 +176,8 @@ export const journey: JourneyEntry[] = [
       id: 'Biro Kerja Sama & Urusan Internasional, UMP',
     },
     text: {
-      en: 'Leave-permit and operations system; 15 of 15 test cases passed.',
-      id: 'Sistem izin cuti dan operasional; 15 dari 15 kasus uji lolos.',
+      en: 'Leave-permit and operations system, live at smart-iao.ump.ac.id; 15 of 15 test cases passed.',
+      id: 'Sistem izin cuti dan operasional, live di smart-iao.ump.ac.id; 15 dari 15 kasus uji lolos.',
     },
   },
   {
@@ -227,8 +227,8 @@ export const journey: JourneyEntry[] = [
     },
     points: [
       {
-        en: 'Designed and built Smart IAO, the operations app of the Bureau of Partnership & International Affairs, to reduce administrative work: inventory management, and travel-permit requests for international students',
-        id: 'Merancang dan mengembangkan Smart IAO, aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta izin perjalanan mahasiswa internasional',
+        en: 'Designed and built Smart IAO (smart-iao.ump.ac.id), the operations app of the Bureau of Partnership & International Affairs, to reduce administrative work: inventory management, and travel-permit requests for international students',
+        id: 'Merancang dan mengembangkan Smart IAO (smart-iao.ump.ac.id), aplikasi pendukung operasional Biro Kerja Sama dan Urusan Internasional, untuk mengurangi beban kerja administratif: manajemen inventaris serta izin perjalanan mahasiswa internasional',
       },
       {
         en: 'Managed the bureau’s WordPress website (international.ump.ac.id), including custom HTML elements',

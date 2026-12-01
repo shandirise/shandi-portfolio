@@ -26,7 +26,7 @@ const figureSize = (text: string) => `${(83 / (text.length * 0.55)).toFixed(2)}c
     featured.map((cs, i) => {
       const flip = i % 2 === 1;
       const image = cs.cover.image && (exists(cs.cover.image) || isDev) ? cs.cover.image : '';
-      const actionIcon = cs.action?.href.startsWith('#') ? 'arrow-down' : 'arrow-up-right';
+      const actions = cs.actions ?? [];
       return (
         <>
           {i > 0 && <RowLine />}
@@ -40,7 +40,9 @@ const figureSize = (text: string) => `${(83 / (text.length * 0.55)).toFixed(2)}c
                   {t(ui.caseStudy, lang)} {pad2(i + 1)}
                 </span>
                 <span class="cover__status">
-                  {cs.cover.live && <span class="live-dot" style="--dot: var(--ink)" />}
+                  {cs.cover.live && (
+                    <span class="live-dot" style={cs.cover.tone === 'accent' ? '--dot: var(--ink)' : undefined} />
+                  )}
                   {t(cs.cover.status, lang)}
                 </span>
               </div>
@@ -120,17 +122,17 @@ const figureSize = (text: string) => `${(83 / (text.length * 0.55)).toFixed(2)}c
                 ))}
               </ul>
 
-              {(cs.action || cs.note) && (
+              {(actions.length > 0 || cs.note) && (
                 <div class="details__actions" data-reveal style="--i:6">
-                  {cs.action && (
+                  {actions.map((a) => (
                     <Button
-                      href={cs.action.href}
-                      variant={cs.action.style ?? 'primary'}
-                      icon={actionIcon}
+                      href={a.href}
+                      variant={a.style ?? 'primary'}
+                      icon={a.href.startsWith('#') ? 'arrow-down' : 'arrow-up-right'}
                     >
-                      {t(cs.action.label, lang)}
+                      {t(a.label, lang)}
                     </Button>
-                  )}
+                  ))}
                   {cs.note && <span class="mono-s muted">{t(cs.note, lang)}</span>}
                 </div>
               )}

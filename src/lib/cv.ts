@@ -136,9 +136,9 @@ export function buildCv(lang: Lang, siteUrl = ''): Promise<Buffer> {
     doc.y += 3.5;
   };
 
-  const brief = (left: string, right: string) => {
+  const brief = (left: string, right: string, link?: string) => {
     ensure(13);
-    row(left, right, { font: F.reg, size: S.body });
+    row(left, right, { font: F.reg, size: S.body, link });
     doc.y += 1;
   };
 
@@ -206,7 +206,7 @@ export function buildCv(lang: Lang, siteUrl = ''): Promise<Buffer> {
       type: f.kicker,
       year: f.year ?? 0,
       stack: f.stack,
-      link: f.action && /^https?:/.test(f.action.href) ? f.action.href : undefined,
+      link: f.actions?.find((a) => /^https?:/.test(a.href))?.href,
       points: f.points ?? [f.oneLiner],
       cv: f.cv,
     })),
@@ -229,7 +229,7 @@ export function buildCv(lang: Lang, siteUrl = ''): Promise<Buffer> {
     projectList.forEach((p) => {
       const stack = p.stack.map(safe).join(', ');
       if (mode(p, 'full') === 'brief') {
-        brief(`${t(p.name)} — ${stack}`, String(p.year));
+        brief(`${t(p.name)} — ${stack}`, String(p.year), p.link);
         return;
       }
       entry({

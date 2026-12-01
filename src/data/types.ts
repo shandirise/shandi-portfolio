@@ -67,7 +67,8 @@ export interface CaseStudy {
   facts: Fact[];
   myPart: Text[];
   stack: string[];
-  action?: { label: Text; href: string; style?: 'primary' | 'secondary' };
+  /** Buttons under the case study. The first web link (https://…) is also used on the CV. */
+  actions?: { label: Text; href: string; style?: 'primary' | 'secondary' }[];
   note?: Text;
   /** CV only: the year, bullet points, and how it appears (default 'full'). */
   year?: number;

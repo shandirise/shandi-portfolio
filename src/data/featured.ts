@@ -32,11 +32,13 @@ export const featured: CaseStudy[] = [
       { en: 'v2.0 rebrand', id: 'Rebrand v2.0' },
     ],
     stack: ['Laravel', 'PHP', 'React', 'TypeScript', 'Tailwind CSS', 'Docker', 'React Native', 'Expo'],
-    action: {
-      label: { en: 'Visit fundor.hu', id: 'Kunjungi fundor.hu' },
-      href: 'https://fundor.hu',
-      style: 'primary',
-    },
+    actions: [
+      {
+        label: { en: 'Visit fundor.hu', id: 'Kunjungi fundor.hu' },
+        href: 'https://fundor.hu',
+        style: 'primary',
+      },
+    ],
     note: {
       en: 'Client code is proprietary · mobile app in review',
       id: 'Kode milik klien · aplikasi mobile sedang direview',
@@ -84,12 +86,18 @@ export const featured: CaseStudy[] = [
       { en: 'Evaluated in a journal article', id: 'Dievaluasi dalam artikel jurnal' },
     ],
     stack: ['PHP', 'MySQL'],
-    action: {
-      label: { en: 'Read the research', id: 'Baca risetnya' },
-      href: '#research',
-      style: 'secondary',
-    },
-    note: { en: 'Internal system · no public link', id: 'Sistem internal · tanpa tautan publik' },
+    actions: [
+      {
+        label: { en: 'Visit smart-iao.ump.ac.id', id: 'Kunjungi smart-iao.ump.ac.id' },
+        href: 'https://smart-iao.ump.ac.id',
+        style: 'primary',
+      },
+      {
+        label: { en: 'Read the research', id: 'Baca risetnya' },
+        href: '#research',
+        style: 'secondary',
+      },
+    ],
     year: 2026,
     cv: 'brief', // one line under Projects; it is also in Experience and Publications on the CV
     points: [
@@ -105,7 +113,8 @@ export const featured: CaseStudy[] = [
     ],
     cover: {
       tone: 'surface',
-      status: 'Peer-reviewed',
+      status: 'Live · Peer-reviewed',
+      live: true,
       figure: '15/15',
       caption: { en: 'test cases passed', id: 'kasus uji lolos' },
       facts: [
