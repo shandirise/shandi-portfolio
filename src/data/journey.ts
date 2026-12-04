@@ -17,6 +17,19 @@ import type { JourneyEntry } from './types';
 export const journey: JourneyEntry[] = [
   // ── 2026 ─────────────────────────────────────────────
   {
+    type: 'project',
+    start: [2026, 12],
+    title: 'SukaPDF',
+    org: {
+      en: 'Free PDF tools that run in the browser',
+      id: 'Alat PDF gratis yang berjalan di browser',
+    },
+    text: {
+      en: '28 tools in Indonesian and English; files are processed on the device and never uploaded.',
+      id: '28 alat dalam bahasa Indonesia dan Inggris; file diproses di perangkat dan tidak pernah diunggah.',
+    },
+  },
+  {
     type: 'research',
     start: [2026, 12],
     title: { en: 'Journal article on Smart IAO', id: 'Artikel jurnal tentang Smart IAO' },

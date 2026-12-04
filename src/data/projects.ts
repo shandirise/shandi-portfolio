@@ -10,6 +10,27 @@ import type { Project } from './types';
 
 export const projects: Project[] = [
   {
+    name: 'SukaPDF',
+    type: { en: 'Web app · Browser-only', id: 'Aplikasi web · Di browser' },
+    description: {
+      en: '28 free PDF and document tools that run entirely in the browser: no uploads, no account, no ads. Indonesian and English.',
+      id: '28 alat PDF dan dokumen gratis yang berjalan sepenuhnya di browser: tanpa upload, tanpa akun, tanpa iklan. Bahasa Indonesia dan Inggris.',
+    },
+    stack: ['Astro', 'React', 'TypeScript', 'Tailwind CSS', 'Vitest', 'Playwright'],
+    year: 2026,
+    links: { site: 'https://sukapdf-nu.vercel.app' }, // code repo is private
+    points: [
+      {
+        en: '28 tools (convert, merge, compress, sign, redact, compare and more) in Indonesian and English',
+        id: '28 alat (konversi, gabung, kompres, tanda tangan, redaksi, bandingkan, dll.) dalam dua bahasa',
+      },
+      {
+        en: 'Static Astro site with React islands: files are processed in the browser (pdf-lib, pdf.js, Web Worker) and never uploaded; every tool has Vitest unit tests and Playwright end-to-end tests',
+        id: 'Astro statis + React: file diproses di browser (pdf-lib, pdf.js), tanpa upload; tiap alat diuji Vitest dan Playwright',
+      },
+    ],
+  },
+  {
     name: 'Studio OS',
     type: { en: 'Web app · Figma to code', id: 'Aplikasi web · Figma ke kode' },
     description: {
@@ -87,6 +108,7 @@ export const projects: Project[] = [
         id: 'Dashboard admin yang dilindungi JWT, API REST dan GraphQL (Apollo) di Firebase, dengan konten pengguna yang disanitasi dari XSS',
       },
     ],
+    cv: 'brief', // one line on the CV, to keep it at 2 pages
   },
   {
     name: 'Todo App',
