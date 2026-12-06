@@ -21,8 +21,8 @@ export const roles: Role[] = [
         id: 'Membangun verifikasi email dan reset kata sandi, kalkulator hibah, dan halaman pinjaman, memperbaiki tata letak di mobile, serta menyelesaikan rebrand v2.0 dalam tim remote bertiga.',
       },
       {
-        en: 'Built the Fundor Android and iOS app in React Native (Expo) on the same API as the website, with app-store requirements such as in-app account deletion; submitted for review in November 2026.',
-        id: 'Membangun aplikasi Android dan iOS Fundor dengan React Native (Expo) di atas API yang sama dengan website, lengkap dengan persyaratan store seperti penghapusan akun di dalam aplikasi; diajukan untuk direview pada November 2026.',
+        en: 'Built the Fundor Android and iOS app in React Native (Expo) on the same API as the website, with app-store requirements such as in-app account deletion; handed over for client review in November 2026, ahead of store submission.',
+        id: 'Membangun aplikasi Android dan iOS Fundor dengan React Native (Expo) di atas API yang sama dengan website, lengkap dengan persyaratan store seperti penghapusan akun di dalam aplikasi; diserahkan untuk direview klien pada November 2026, sebelum diajukan ke store.',
       },
       {
         en: 'Working on a second client project that cannot be published yet under the client’s terms.',
